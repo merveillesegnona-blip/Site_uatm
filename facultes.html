@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Facultés — UATM GASA Formation — UATM GASA Formation</title>
+  <meta name="description" content="Les 4 UFR et 23 filières agréées de l'UATM GASA Formation." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img src="assets/uatm-logo.png" alt="Logo UATM" />
+        <div class="logo-text">
+          <span class="logo-title">UATM</span>
+          <span class="logo-sub">GASA Formation</span>
+        </div>
+      </a>
+      <nav class="nav" id="mainNav">
+        <a href="index.html" class="">Accueil</a>
+        <a href="actualites.html" class="">Actualités</a>
+        <a href="admission.html" class="">Admission</a>
+        <a href="facultes.html" class="active">Facultés</a>
+        <a href="hebergement.html" class="">Hébergement</a>
+        <a href="recherche.html" class="">Recherche</a>
+        <a href="contact.html" class="">Contact</a>
+        <a href="admission.html" class="btn btn-primary btn-sm">Postuler</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <div class="page-hero-content">
+        <span class="eyebrow gold">Quatre UFR · 23 filières</span>
+        <h1>Nos Facultés</h1>
+        <p>Une offre académique pluridisciplinaire pensée pour les défis de l'Afrique du XXIᵉ siècle.</p>
+        <div class="gold-rule"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="tabs">
+        <button class="tab active" data-target="ufr-tech">Sciences & Techniques</button>
+        <button class="tab" data-target="ufr-agro">Sciences Agronomiques</button>
+        <button class="tab" data-target="ufr-gestion">Sciences de Gestion</button>
+        <button class="tab" data-target="ufr-droit">Sciences Juridiques</button>
+      </div>
+
+      <div class="tab-panel active" id="ufr-tech">
+        <img src="assets/lab-tech.png" alt="Sciences & Techniques" />
+        <div>
+          <span class="eyebrow">UFR</span>
+          <h2>Sciences & Techniques</h2>
+          <div class="gold-rule"></div>
+          <p class="lead">Ingénierie, informatique, électronique, énergies — au cœur de la transformation numérique africaine.</p>
+          <div class="eyebrow" style="margin-top:32px">Filières proposées</div>
+          <ul class="filieres-list">
+            <li>Systèmes Industriels</li><li>Réseaux Informatiques & Télécoms</li>
+            <li>Systèmes Informatiques et Logiciels (SIL)</li><li>Biotechnologie</li>
+            <li>Génie Électrique</li><li>Énergies Renouvelables</li>
+            <li>Froid & Climatisation</li><li>Cybersécurité</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="ufr-agro">
+        <img src="assets/agronomy.png" alt="Sciences Agronomiques" />
+        <div>
+          <span class="eyebrow">UFR</span>
+          <h2>Sciences Agronomiques</h2>
+          <div class="gold-rule"></div>
+          <p class="lead">250 hectares de champs cultivables pour formez les acteurs d'une agriculture moderne et durable.</p>
+          <div class="eyebrow" style="margin-top:32px">Filières proposées</div>
+          <ul class="filieres-list">
+            <li>Production animale</li><li>Production végétale</li>
+            <li>Pisciculture</li><li>Agro-économie</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="ufr-gestion">
+        <img src="assets/management.png" alt="Sciences de Gestion" />
+        <div>
+          <span class="eyebrow">UFR</span>
+          <h2>Sciences de Gestion</h2>
+          <div class="gold-rule"></div>
+          <p class="lead">Finance, marketing, logistique, RH : préparer les leaders du secteur privé africain.</p>
+          <div class="eyebrow" style="margin-top:32px">Filières proposées</div>
+          <ul class="filieres-list">
+            <li>Finance Comptabilité Audit</li><li>Banque Finance Assurance</li>
+            <li>Marketing Communication Commerce</li><li>Logistique & Transport</li>
+            <li>Gestion de projets</li><li>Ressources Humaines</li>
+            <li>Marketing Digital</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="ufr-droit">
+        <img src="assets/law.png" alt="Sciences Juridiques" />
+        <div>
+          <span class="eyebrow">UFR</span>
+          <h2>Sciences Juridiques & Politiques</h2>
+          <div class="gold-rule"></div>
+          <p class="lead">Former les juristes, diplomates et décideurs publics de demain.</p>
+          <div class="eyebrow" style="margin-top:32px">Filières proposées</div>
+          <ul class="filieres-list">
+            <li>Droit</li><li>Communication & Relations Internationales</li>
+            <li>Diplomatie</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo">
+          <img src="assets/uatm-logo.png" alt="UATM" />
+          <div class="logo-text">
+            <span class="logo-title light">UATM</span>
+            <span class="logo-sub light">GASA Formation</span>
+          </div>
+        </div>
+        <p>Le Générateur d'Avenir — la plus ancienne université privée du Bénin, depuis 1992.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="facultes.html">Facultés</a></li>
+          <li><a href="admission.html">Admission</a></li>
+          <li><a href="recherche.html">Recherche</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Campus</h4>
+        <ul>
+          <li>Gbégamey (siège)</li>
+          <li>Abomey-Calavi</li>
+          <li>Agla</li>
+          <li>Akpakpa</li>
+          <li>Porto-Novo</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Cotonou, Bénin</li>
+          <li>+229 21 30 86 87</li>
+          <li>+229 65 78 77 21</li>
+          <li><a href="mailto:info@uatm-gasa.com">info@uatm-gasa.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container row">
+        <p>© <span id="year"></span> UATM GASA Formation. Tous droits réservés.</p>
+        <p class="italic">« Le Générateur d'Avenir »</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — UATM GASA Formation — UATM GASA Formation</title>
+  <meta name="description" content="Coordonnées et formulaire de contact de l'UATM GASA Formation." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img src="assets/uatm-logo.png" alt="Logo UATM" />
+        <div class="logo-text">
+          <span class="logo-title">UATM</span>
+          <span class="logo-sub">GASA Formation</span>
+        </div>
+      </a>
+      <nav class="nav" id="mainNav">
+        <a href="index.html" class="">Accueil</a>
+        <a href="actualites.html" class="">Actualités</a>
+        <a href="admission.html" class="">Admission</a>
+        <a href="facultes.html" class="">Facultés</a>
+        <a href="hebergement.html" class="">Hébergement</a>
+        <a href="recherche.html" class="">Recherche</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="admission.html" class="btn btn-primary btn-sm">Postuler</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <img src="assets/hero-campus.jpg" alt="" class="hero-bg" />
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <div class="page-hero-content">
+        <span class="eyebrow gold">Nous écrire</span>
+        <h1>Contact</h1>
+        <p>Notre équipe est à votre écoute pour toute demande d'information.</p>
+        <div class="gold-rule"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <span class="eyebrow">Coordonnées</span>
+        <h2>Restons en contact.</h2>
+        <div class="gold-rule"></div>
+        <ul>
+          <li><div class="contact-icon">📍</div><div><strong>Siège principal</strong><br /><span>Gbégamey, Cotonou — Bénin</span></div></li>
+          <li><div class="contact-icon">📞</div><div><strong>Téléphone</strong><br /><span>+229 21 30 86 87 · +229 65 78 77 21</span></div></li>
+          <li><div class="contact-icon">✉️</div><div><strong>Email</strong><br /><a href="mailto:info@uatm-gasa.com">info@uatm-gasa.com</a></div></li>
+        </ul>
+        <div style="margin-top:32px">
+          <div class="eyebrow">Nos campus</div>
+          <div class="campus-tags">
+            <span>Gbégamey</span><span>Abomey-Calavi</span><span>Agla</span><span>Akpakpa</span><span>Porto-Novo</span>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form" data-form>
+        <div class="field"><label>Nom complet</label><input type="text" required /></div>
+        <div class="field"><label>Email</label><input type="email" required /></div>
+        <div class="field"><label>Sujet</label><input type="text" required /></div>
+        <div class="field"><label>Message</label><textarea rows="5" required></textarea></div>
+        <button type="submit" class="btn btn-primary">Envoyer le message</button>
+        <div class="form-success">✓ Message envoyé. Nous vous répondrons rapidement.</div>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo">
+          <img src="assets/uatm-logo.png" alt="UATM" />
+          <div class="logo-text">
+            <span class="logo-title light">UATM</span>
+            <span class="logo-sub light">GASA Formation</span>
+          </div>
+        </div>
+        <p>Le Générateur d'Avenir — la plus ancienne université privée du Bénin, depuis 1992.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="facultes.html">Facultés</a></li>
+          <li><a href="admission.html">Admission</a></li>
+          <li><a href="recherche.html">Recherche</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Campus</h4>
+        <ul>
+          <li>Gbégamey (siège)</li>
+          <li>Abomey-Calavi</li>
+          <li>Agla</li>
+          <li>Akpakpa</li>
+          <li>Porto-Novo</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Cotonou, Bénin</li>
+          <li>+229 21 30 86 87</li>
+          <li>+229 65 78 77 21</li>
+          <li><a href="mailto:info@uatm-gasa.com">info@uatm-gasa.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container row">
+        <p>© <span id="year"></span> UATM GASA Formation. Tous droits réservés.</p>
+        <p class="italic">« Le Générateur d'Avenir »</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
